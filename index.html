@@ -1,0 +1,198 @@
+<!-- Литвиненко П. Ю., група ПІ-251, варіант 17. Лабораторна робота №6 -->
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cha. Інтернет-магазин листового чаю</title>
+    <!-- Bootstrap 5.3.9, локальні файли -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- власні стилі, після фреймворка -->
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-md bg-white border-bottom" aria-label="Головне меню">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Cha</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Відкрити меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#catalog">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#delivery">Доставка</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacts">Контакти</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container py-5 my-md-5" id="hero">
+            <p class="hero-eyebrow text-uppercase fw-semibold small text-muted mb-3">Інтернет-магазин чаю</p>
+            <h1 class="display-5 fw-medium mb-3">Листовий чай для вашого дому</h1>
+            <div class="row">
+                <div class="col-md-8 col-lg-6">
+                    <p class="lead text-muted mb-4">Відбираємо чай з перевірених плантацій і доставляємо його свіжим до ваших дверей.</p>
+                </div>
+            </div>
+            <a class="btn btn-primary btn-lg rounded-pill px-4" href="#catalog">Обрати чай</a>
+        </section>
+
+        <section class="container py-5" id="catalog">
+            <h2 class="mb-4">Каталог чаю</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <div class="ratio ratio-16x9">
+                            <img class="card-img-top object-fit-cover" src="images/dan-cong.jpg" alt="Піала зі світлим золотистим настоєм улуну і довге скручене сухе листя" width="400" height="364">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h4">Улун Фенхуан Дань Цун</h3>
+                            <p class="card-text text-muted small">Гуандунський улун з довгим скрученим листям і квітково-фруктовим ароматом. Заварювати водою <strong>90–95 °C</strong>.</p>
+                            <p class="fw-semibold text-primary mt-auto">Ціна: <data value="420">420 грн</data> за 100 г</p>
+                            <a class="btn btn-primary" href="#order">Купити</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <div class="ratio ratio-16x9">
+                            <img class="card-img-top object-fit-cover" src="images/dian-hong.jpg" alt="Скляний глечик і піала з бурштиновим настоєм поруч із тарілкою червоного чаю з золотистими бруньками" width="400" height="381">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h4">Червоний чай Дянь Хун</h3>
+                            <p class="card-text text-muted small">Юньнаньський червоний чай із золотистими бруньками та <em>медовим</em> смаком. Витримує до чотирьох заварювань.</p>
+                            <p class="fw-semibold text-primary mt-auto">Ціна: <data value="350">350 грн</data> за 100 г</p>
+                            <a class="btn btn-primary" href="#order">Купити</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <div class="ratio ratio-16x9">
+                            <img class="card-img-top object-fit-cover" src="images/pu-erh.jpg" alt="Пресовані таблетки шу пуеру і сухе листя біля глиняної чаші" width="400" height="381">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h4">Шу пуер</h3>
+                            <p class="card-text text-muted small">Витриманий китайський чай, пресований у невеликі таблетки на одне заварювання. Має глибокий землистий смак.</p>
+                            <p class="fw-semibold text-primary mt-auto">Ціна: <data value="450">450 грн</data> за 100 г</p>
+                            <a class="btn btn-primary" href="#order">Купити</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="container py-5" id="delivery">
+            <h2 class="mb-4">Умови доставки</h2>
+            <div class="table-responsive">
+                <table class="table caption-top">
+                    <caption>Способи отримання замовлення, терміни та вартість</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Спосіб отримання</th>
+                            <th scope="col">Термін</th>
+                            <th scope="col">Вартість</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Кур'єр по Чернігову</td>
+                            <td>У день замовлення</td>
+                            <td>60 грн, від 800 грн безкоштовно</td>
+                        </tr>
+                        <tr>
+                            <td>Відділення <abbr title="Нова пошта">НП</abbr></td>
+                            <td>1–2 дні</td>
+                            <td>За тарифами перевізника</td>
+                        </tr>
+                        <tr>
+                            <td>Укрпошта</td>
+                            <td>3–5 днів</td>
+                            <td>45 грн</td>
+                        </tr>
+                        <tr>
+                            <td>Самовивіз з магазину</td>
+                            <td>Через 2 години</td>
+                            <td>Безкоштовно</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="container py-5" id="order">
+            <h2 class="mb-4">Оформлення замовлення</h2>
+            <div class="row">
+                <div class="col-lg-8 col-xl-6">
+                    <form class="row g-3" action="#" method="post">
+                        <div class="col-md-6">
+                            <label for="name" class="form-label">Ваше імʼя</label>
+                            <input type="text" class="form-control" id="name" name="name" placeholder="Марія" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="phone" class="form-label">Телефон</label>
+                            <input type="tel" class="form-control" id="phone" name="phone" placeholder="+380 50 123 45 67" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="delivery-method" class="form-label">Спосіб отримання</label>
+                            <select class="form-select" id="delivery-method" name="delivery">
+                                <option value="courier">Кур'єр по Чернігову</option>
+                                <option value="nova-poshta">Відділення Нової пошти</option>
+                                <option value="ukrposhta">Укрпошта</option>
+                                <option value="pickup">Самовивіз</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="comment" class="form-label">Коментар до замовлення</label>
+                            <textarea class="form-control" id="comment" name="comment" rows="4" placeholder="Назва чаю, кількість, зручний час доставки"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary">Оформити замовлення</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white border-top mt-5 pt-5 pb-4" id="contacts">
+        <div class="container">
+            <div class="row g-4">
+                <section class="col-md-4">
+                    <h2 class="h5">Cha</h2>
+                    <p class="text-muted">Листовий чай з перевірених плантацій і доставка до ваших дверей.</p>
+                </section>
+                <nav class="col-md-4" aria-label="Розділи сайту">
+                    <h2 class="h5">Розділи</h2>
+                    <ul class="list-unstyled">
+                        <li><a href="#catalog">Каталог</a></li>
+                        <li><a href="#delivery">Доставка</a></li>
+                        <li><a href="#order">Замовлення</a></li>
+                    </ul>
+                </nav>
+                <section class="col-md-4">
+                    <h2 class="h5">Контакти</h2>
+                    <address class="text-muted">
+                        Cha, м. Чернігів<br>
+                        Телефон: <a href="tel:+380501234567">+380 50 123 45 67</a>
+                    </address>
+                </section>
+            </div>
+            <p class="border-top pt-3 mt-4 mb-0 small text-muted">Cha, 2026</p>
+        </div>
+    </footer>
+
+    <!-- скрипти фреймворка перед закриттям body: потрібні для згортання меню -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
